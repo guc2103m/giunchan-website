@@ -164,4 +164,8 @@ buildCMS(root);
 buildEnglishArticles(root);
 prepareEnglishInsights(root);
 
-for(const route of ['/rnd/gmk/','/insights/gmk-material/']){const file=path.join(dist,route.slice(1),'index.html');fs.writeFileSync(file,approvedGMKName(fs.readFileSync(file,'utf8'),route));}
+for(const route of ['/rnd/gmk/','/insights/gmk-material/']){
+ const file=path.join(dist,route.slice(1),'index.html');
+ // Vercel serves migrated CMS pages through api/content.js after static removal.
+ if(fs.existsSync(file))fs.writeFileSync(file,approvedGMKName(fs.readFileSync(file,'utf8'),route));
+}
