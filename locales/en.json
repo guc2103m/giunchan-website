@@ -1,0 +1,227 @@
+{
+  "nav": {
+    "company": "Company",
+    "rnd": "R&D",
+    "business": "Business",
+    "brand": "dodoon",
+    "ir": "IR",
+    "insights": "Insights",
+    "blog": "Blog",
+    "intro": "Overview",
+    "history": "History & location",
+    "sustainability": "Sustainability",
+    "research": "Research overview",
+    "technology": "Core Technologies",
+    "evidence": "R&D Milestones",
+    "patents": "Patents",
+    "overview": "Business overview",
+    "ingredient": "Ingredient supply",
+    "development": "Product development",
+    "story": "Brand story",
+    "products": "Compare products",
+    "researchData": "Research resources",
+    "newsroom": "Media Resources"
+  },
+  "common": {
+    "contact": "Contact Us",
+    "ingredient": "Ingredient Inquiry",
+    "learnMore": "Learn more",
+    "viewMore": "View More",
+    "backToList": "Back to list",
+    "homeContact": "Ingredient & Partnership Inquiries",
+    "homeTechnology": "Explore GMK® Technology",
+    "more": "View More",
+    "inquirySupply": "Ingredient Supply Inquiry",
+    "inquiryProduct": "Product Development Inquiry",
+    "inquiryPartnership": "Investment & Partnership Inquiry"
+  },
+  "footer": {
+    "tagline": "A Bio-Based Ingredient Specialist in Co-Cultivation and Fermentation",
+    "privacy": "Privacy policy",
+    "companyName": "Giunchan Co., Ltd."
+  },
+  "system": {
+    "language": "Choose language",
+    "skip": "Skip to Content",
+    "notFound": "Page not found",
+    "openMenu": "Open Menu",
+    "closeMenu": "Close Menu",
+    "mainNav": "Main Navigation"
+  },
+  "home": {
+    "hero": {
+      "title": "Understanding nature with care. Exploring its potential through science.",
+      "description": "Giunchan Co., Ltd. specializes in naturally derived bio-based ingredients. We develop our core ingredient, GMK®, through mushroom mycelium co-cultivation and fermentation, and bring it to market through ingredient supply and consumer products."
+    }
+  },
+  "metadata": {
+    "/": {
+      "title": "GMK® Bio-Based Ingredients & Co-Cultivation Technology | Giunchan",
+      "description": "Giunchan develops GMK® through mushroom mycelium co-cultivation and fermentation, supplies ingredients, and collaborates on product development.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "GMK® Bio-Based Ingredients & Co-Cultivation Technology | Giunchan",
+        "description": "Giunchan develops GMK® through mushroom mycelium co-cultivation and fermentation, supplies ingredients, and collaborates on product development."
+      }
+    },
+    "/company/": {
+      "title": "About Giunchan · Co-Cultivation & Ingredient Research",
+      "description": "Founded in 2015, Giunchan develops GMK® through mushroom mycelium co-cultivation and fermentation, connecting ingredient research with product development.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "About Giunchan · Co-Cultivation & Ingredient Research",
+        "description": "Founded in 2015, Giunchan develops GMK® through mushroom mycelium co-cultivation and fermentation, connecting ingredient research with product development."
+      }
+    },
+    "/rnd/": {
+      "title": "R&D Overview | Giunchan",
+      "description": "Explore Giunchan’s GMK® production technology, preclinical and safety research, human clinical trial, and current ingredient recognition process in Korea.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "R&D Overview | Giunchan",
+        "description": "Explore Giunchan’s GMK® production technology, preclinical and safety research, human clinical trial, and current ingredient recognition process in Korea."
+      }
+    },
+    "/contact/": {
+      "title": "Contact | Giunchan",
+      "description": "Giunchan researches biomaterials based on mushroom mycelia."
+    },
+    "/insights/": {
+      "title": "Insights | Giunchan",
+      "description": "Explore accessible insights into co-cultivation technology and GMK®, along with research findings, company news, and media coverage.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "Insights | Giunchan",
+        "description": "Explore accessible insights into co-cultivation technology and GMK®, along with research findings, company news, and media coverage."
+      }
+    },
+    "/business/": {
+      "title": "Business | Giunchan",
+      "description": "Explore Giunchan’s GMK® ingredient supply, product development partnerships, consumer products, and international collaboration.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "Business | Giunchan",
+        "description": "Explore Giunchan’s GMK® ingredient supply, product development partnerships, consumer products, and international collaboration."
+      }
+    },
+    "/business/ingredients/": {
+      "title": "GMK® Ingredient Supply | Giunchan",
+      "description": "Explore GMK® ingredient forms, including powder, extract, and liquid extract, and discuss specifications, applications, and supply terms.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "GMK® Ingredient Supply | Giunchan",
+        "description": "Explore GMK® ingredient forms, including powder, extract, and liquid extract, and discuss specifications, applications, and supply terms."
+      }
+    },
+    "/business/development/": {
+      "title": "Product Development Support | Giunchan",
+      "description": "Discuss GMK® product development, from planning and formulation to sensory evaluation, labeling review, manufacturing partnerships, and delivery.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "Product Development Support | Giunchan",
+        "description": "Discuss GMK® product development, from planning and formulation to sensory evaluation, labeling review, manufacturing partnerships, and delivery."
+      }
+    },
+    "/rnd/gmk/": {
+      "title": "GMK® & Co-Cultivation Technology | Giunchan",
+      "description": "Learn how Giunchan’s mushroom spawn, grain substrate, and cultivation environment technologies support GMK® co-cultivation and ingredient applications.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "GMK® & Co-Cultivation Technology | Giunchan",
+        "description": "Learn how Giunchan’s mushroom spawn, grain substrate, and cultivation environment technologies support GMK® co-cultivation and ingredient applications."
+      }
+    },
+    "/rnd/evidence/": {
+      "title": "GMK® Research Evidence | Giunchan",
+      "description": "Review scientific publications, safety studies, and a summary of the GMK® extract human clinical trial, with each research stage presented separately.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "GMK® Research Evidence | Giunchan",
+        "description": "Review scientific publications, safety studies, and a summary of the GMK® extract human clinical trial, with each research stage presented separately."
+      }
+    },
+    "/rnd/patents/": {
+      "title": "Patents & Intellectual Property | Giunchan",
+      "description": "Explore Giunchan’s granted Korean and U.S. patents related to GMK® production and applications, and view patent certificates.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "Patents & Intellectual Property | Giunchan",
+        "description": "Explore Giunchan’s granted Korean and U.S. patents related to GMK® production and applications, and view patent certificates."
+      }
+    },
+    "/insights/drink-1/": {
+      "title": "Opportunities for Liquid Ingredients in Changing Beverage Consumption | Giunchan",
+      "description": "Giunchan’s ingredient and product development capabilities for evolving beverage trends.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "Opportunities for Liquid Ingredients in Changing Beverage Consumption | Giunchan",
+        "description": "Giunchan’s ingredient and product development capabilities for evolving beverage trends."
+      }
+    },
+    "/insights/are-mushrooms-plants/": {
+      "title": "Are Mushrooms Plants? | Giunchan",
+      "description": "Why mushrooms are not plants, the differences between hyphae, mycelium, and fruiting bodies, and the life cycle from spores to fruiting bodies.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "Are Mushrooms Plants? | Giunchan",
+        "description": "Why mushrooms are not plants, the differences between hyphae, mycelium, and fruiting bodies, and the life cycle from spores to fruiting bodies."
+      }
+    },
+    "/insights/food-label-guide/": {
+      "title": "How Do Food Categories Differ in Korea? | Giunchan",
+      "description": "A simple guide to distinguishing health foods, general foods, foods with functional claims, and health functional foods.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "How Do Food Categories Differ in Korea? | Giunchan",
+        "description": "A simple guide to distinguishing health foods, general foods, foods with functional claims, and health functional foods."
+      }
+    },
+    "/insights/gmk-material/": {
+      "title": "What Is GMK®? | Giunchan",
+      "description": "An ingredient made by co-cultivating mycelia from three mushroom species on barley.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "What Is GMK®? | Giunchan",
+        "description": "An ingredient made by co-cultivating mycelia from three mushroom species on barley."
+      }
+    },
+    "/insights/what-is-gmk/": {
+      "title": "What Is Mushroom Mycelium? | Giunchan",
+      "description": "The difference from mushrooms, the role of mycelium, and cultivation.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "What Is Mushroom Mycelium? | Giunchan",
+        "description": "The difference from mushrooms, the role of mycelium, and cultivation."
+      }
+    },
+    "/insights/human-study-and-approval/": {
+      "title": "What Is an Individually Recognized Ingredient in Korea? | Giunchan",
+      "description": "How it differs from general food ingredients and how recognition works.",
+      "status": "proposal-for-local-review",
+      "openGraph": {
+        "title": "What Is an Individually Recognized Ingredient in Korea? | Giunchan",
+        "description": "How it differs from general food ingredients and how recognition works."
+      }
+    },
+    "/products/mushroom-spoon/": {
+      "title": "Giunchan Mycelium Powder | Giunchan",
+      "description": "A series of GMK® mycelium powders for rice and everyday cooking."
+    },
+    "/products/mushroom-giuncha/": {
+      "title": "Giunchan Tea | Giunchan",
+      "description": "GMK® mushroom tea bags for hot or cold brewing."
+    },
+    "/products/masimyeon-giuncha/": {
+      "title": "Giunchan Immune Tea | Giunchan",
+      "description": "A ready-to-drink bottled beverage made with GMK® extract."
+    },
+    "/products/giuncha-concentrate/": {
+      "title": "Giuncha Essence | Giunchan",
+      "description": "A pump-dispensed liquid concentrate to mix with water."
+    },
+    "/products/": {
+      "title": "dodoon Products | Giunchan",
+      "description": "Explore Giunchan products and formats, including powders, tea bags, bottled beverages and liquid concentrates."
+    }
+  }
+}

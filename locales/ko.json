@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "company": "회사소개",
+    "rnd": "R&D",
+    "business": "사업분야",
+    "brand": "도두온",
+    "ir": "IR",
+    "insights": "인사이트",
+    "blog": "블로그",
+    "intro": "기업소개",
+    "history": "연혁·오시는 길",
+    "sustainability": "지속가능한 실천",
+    "research": "연구개발 현황",
+    "technology": "보유 기술",
+    "evidence": "연구 발자취",
+    "patents": "보유 특허",
+    "overview": "사업 개요",
+    "ingredient": "원료 공급",
+    "development": "제품화 지원",
+    "story": "브랜드 이야기",
+    "products": "제품 비교",
+    "researchData": "연구자료",
+    "newsroom": "미디어자료"
+  },
+  "common": {
+    "contact": "문의하기",
+    "ingredient": "원료 문의",
+    "learnMore": "더 알아보기",
+    "viewMore": "자세히 보기",
+    "backToList": "목록으로",
+    "homeContact": "원료·협업 문의",
+    "homeTechnology": "GMK® 기술 알아보기",
+    "more": "더보기",
+    "inquirySupply": "원료 공급 문의",
+    "inquiryProduct": "제품개발 문의",
+    "inquiryPartnership": "투자·사업협력 문의"
+  },
+  "footer": {
+    "tagline": "복합배양·발효 기술 기반 바이오소재 전문기업",
+    "privacy": "개인정보처리방침",
+    "companyName": "주식회사 기운찬"
+  },
+  "system": {
+    "language": "언어 선택",
+    "skip": "본문 바로가기",
+    "notFound": "페이지를 찾을 수 없습니다",
+    "openMenu": "메뉴 열기",
+    "closeMenu": "메뉴 닫기",
+    "mainNav": "주 메뉴"
+  },
+  "home": {
+    "hero": {
+      "title": "자연을 이해하는 섬세함으로,\n가능성을 증명하는 과학으로",
+      "description": "주식회사 기운찬은 버섯균사체 복합배양·발효 기술로 핵심 소재 GMK®를 개발하고, 원료 공급과 소비자 제품으로 사업화하는 천연물 바이오소재 전문기업입니다."
+    }
+  },
+  "metadata": {}
+}

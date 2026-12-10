@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "company": "公司介绍",
+    "rnd": "研发",
+    "business": "业务领域",
+    "brand": "도두온",
+    "ir": "IR",
+    "insights": "洞察",
+    "blog": "博客",
+    "intro": "企业介绍",
+    "history": "历史与交通",
+    "sustainability": "可持续实践",
+    "research": "研发概况",
+    "technology": "核心技术",
+    "evidence": "研究历程",
+    "patents": "专利",
+    "overview": "业务概况",
+    "ingredient": "原料供应",
+    "development": "产品开发支持",
+    "story": "品牌故事",
+    "products": "产品比较",
+    "researchData": "研究资料",
+    "newsroom": "媒体资料"
+  },
+  "common": {
+    "contact": "联系我们",
+    "ingredient": "原料咨询",
+    "learnMore": "了解更多",
+    "viewMore": "查看详情",
+    "backToList": "返回列表",
+    "homeContact": "原料与合作咨询",
+    "homeTechnology": "了解 GMK® 技术",
+    "more": "더보기",
+    "inquirySupply": "원료 공급 문의",
+    "inquiryProduct": "제품개발 문의",
+    "inquiryPartnership": "투자·사업협력 문의"
+  },
+  "footer": {
+    "tagline": "基于复合培养与发酵技术的生物材料企业",
+    "privacy": "隐私政策",
+    "companyName": "주식회사 기운찬"
+  },
+  "system": {
+    "language": "选择语言",
+    "skip": "跳转到正文",
+    "notFound": "页面未找到",
+    "openMenu": "메뉴 열기",
+    "closeMenu": "메뉴 닫기",
+    "mainNav": "주 메뉴"
+  },
+  "home": {
+    "hero": {
+      "title": "理解自然，\n以科学探索可能",
+      "description": "气韵灿研究基于蘑菇菌丝体的生物材料。"
+    }
+  },
+  "metadata": {
+    "/": {
+      "title": "气韵灿 | 天然生物材料",
+      "description": "气韵灿研究基于蘑菇菌丝体的生物材料。"
+    },
+    "/company/": {
+      "title": "公司介绍 | 气韵灿",
+      "description": "气韵灿研究基于蘑菇菌丝体的生物材料。"
+    },
+    "/rnd/": {
+      "title": "研究开发 | 气韵灿",
+      "description": "气韵灿研究基于蘑菇菌丝体的生物材料。"
+    },
+    "/contact/": {
+      "title": "联系我们 | 气韵灿",
+      "description": "气韵灿研究基于蘑菇菌丝体的生物材料。"
+    }
+  }
+}

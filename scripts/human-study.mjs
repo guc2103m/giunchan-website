@@ -7,7 +7,7 @@ export function humanStudy(actions){
   [image('randomization','시험군과 대조군으로 무작위배정하는 아이콘'),'시험 방식','다기관, 무작위배정, 이중눈가림, 위약대조, 평행설계'],
   [image('intake','시험 소재 섭취를 나타내는 캡슐 아이콘'),'시험 소재와 섭취','GMK® 추출물, 1일 1,200 mg, 16주']
  ];
- const visits=[['Screening','V1','대상자 선정, 동의서 작성, 인구학적 조사, 선정·제외 기준 확인'],['Week 0','V2, Baseline','무작위배정 및 섭취 시작, K-MMSE 사전 검사, 활력징후·혈액검사'],['Week 8','V3','복약 순응도, 이상반응 및 병용약물 확인'],['Week 16','V4, End','K-MMSE 사후 검사, 이차 유효성 및 안전성 최종 평가']];
+ const visits=[['Screening','V1','대상자 선정, 동의서 작성, 인구학적 조사, 선정·제외 기준 확인, K-MMSE 사전검사, 활력징후·이학적 검사, 혈액·요검사'],['Week 0','V2, Baseline','선정·제외 기준 재확인, 무작위배정 및 섭취 시작, 활력징후·이학적 검사, 이상사례 및 병용약물 확인'],['Week 8','V3','복약 순응도, 이상반응 및 병용약물 확인'],['Week 16','V4, End','K-MMSE 사후 검사, 이차 유효성 및 안전성 최종 평가']];
  return `<section id="RE04" class="article-section study-summary" data-content-id="RE04" aria-labelledby="study-title">
  <div class="section-kicker">RESEARCH EVIDENCE</div>
  <h2 id="study-title">GMK® 추출물 인체적용시험 연구 결과 요약</h2>

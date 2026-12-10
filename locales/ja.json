@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "company": "会社紹介",
+    "rnd": "研究開発",
+    "business": "事業分野",
+    "brand": "도두온",
+    "ir": "IR",
+    "insights": "インサイト",
+    "blog": "ブログ",
+    "intro": "企業概要",
+    "history": "沿革・アクセス",
+    "sustainability": "持続可能な取り組み",
+    "research": "研究開発状況",
+    "technology": "保有技術",
+    "evidence": "研究の歩み",
+    "patents": "特許",
+    "overview": "事業概要",
+    "ingredient": "原料供給",
+    "development": "製品化支援",
+    "story": "ブランドストーリー",
+    "products": "製品比較",
+    "researchData": "研究資料",
+    "newsroom": "メディア資料"
+  },
+  "common": {
+    "contact": "お問い合わせ",
+    "ingredient": "原料のお問い合わせ",
+    "learnMore": "詳しく見る",
+    "viewMore": "詳細を見る",
+    "backToList": "一覧へ戻る",
+    "homeContact": "原料・協業のお問い合わせ",
+    "homeTechnology": "GMK® 技術を知る",
+    "more": "더보기",
+    "inquirySupply": "원료 공급 문의",
+    "inquiryProduct": "제품개발 문의",
+    "inquiryPartnership": "투자·사업협력 문의"
+  },
+  "footer": {
+    "tagline": "複合培養・発酵技術によるバイオ素材企業",
+    "privacy": "プライバシーポリシー",
+    "companyName": "주식회사 기운찬"
+  },
+  "system": {
+    "language": "言語を選択",
+    "skip": "本文へ移動",
+    "notFound": "ページが見つかりません",
+    "openMenu": "메뉴 열기",
+    "closeMenu": "메뉴 닫기",
+    "mainNav": "주 메뉴"
+  },
+  "home": {
+    "hero": {
+      "title": "自然を理解し、\n可能性を科学で確かめる",
+      "description": "Giunchanはキノコ菌糸体を基盤とするバイオ素材を研究しています。"
+    }
+  },
+  "metadata": {
+    "/": {
+      "title": "Giunchan | 天然バイオ素材",
+      "description": "Giunchanはキノコ菌糸体を基盤とするバイオ素材を研究しています。"
+    },
+    "/company/": {
+      "title": "会社紹介 | Giunchan",
+      "description": "Giunchanはキノコ菌糸体を基盤とするバイオ素材を研究しています。"
+    },
+    "/rnd/": {
+      "title": "研究開発 | Giunchan",
+      "description": "Giunchanはキノコ菌糸体を基盤とするバイオ素材を研究しています。"
+    },
+    "/contact/": {
+      "title": "お問い合わせ | Giunchan",
+      "description": "Giunchanはキノコ菌糸体を基盤とするバイオ素材を研究しています。"
+    }
+  }
+}

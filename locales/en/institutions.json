@@ -1,0 +1,38 @@
+{
+  "checkedDateKST": "2026-10-10",
+  "companyName": "Giunchan Co., Ltd.",
+  "companyNameBasis": "Current explicit user instruction and official company site; no direct IR PDF inspection",
+  "names": {
+    "건양대학교 의과대학": "College of Medicine, Konyang University",
+    "베렉스": "BeRex",
+    "원광대학교": "Wonkwang University",
+    "현대바이오": "Hyundai Bioscience Co., Ltd.",
+    "홋카이도대학": "Hokkaido University",
+    "IGC 인천글로벌캠퍼스": "Incheon Global Campus (IGC)"
+  },
+  "unitValues": {
+    "Current: CEO, 베렉스": "Current: CEO, BeRex",
+    "Professor, 원광대학교": "Professor, Wonkwang University",
+    "Former: CEO, 현대바이오": "Former: CEO, Hyundai Bioscience Co., Ltd.",
+    "Ph.D. in Immunology, 홋카이도대학, Japan": "Ph.D. in Immunology, Hokkaido University, Japan",
+    "Professor, 건양대학교 의과대학": "Professor, College of Medicine, Konyang University",
+    "Professor, IGC 인천글로벌캠퍼스": "Professor, Incheon Global Campus (IGC)",
+    "주식회사 기운찬": "Giunchan Co., Ltd.",
+    "Current: Management Advisor, Giunchan": "Current: Management Advisor, Giunchan Co., Ltd.",
+    "Current: Registered Director, Giunchan": "Current: Registered Director, Giunchan Co., Ltd.",
+    "Current: Technical Advisor, Giunchan": "Current: Technical Advisor, Giunchan Co., Ltd.",
+    "Dean, 건양대학교 의과대학원": "Dean, Graduate School of Medicine, Konyang University",
+    "Giunchan is a food biotechnology company that began with research into the potential of diverse mushrooms and their mycelium, rather than with product sales. Through our in-house research institute, we have built a body of research on mycelium cultivation and fermentation, ingredient properties, potential applications, and quality.": "Giunchan is a food biotechnology company that began with research into the potential of diverse mushrooms and their mycelium, rather than with product sales. Through the Giunchan R&D Center, we have built a body of research on mycelium cultivation and fermentation, ingredient properties, potential applications, and quality."
+  },
+  "pendingUnchanged": [
+    "Chair, 일반사단법인 글로벌 기술자원 아카데미 (GTRA)",
+    "Current: Head, Kapable F&C",
+    "Former: CEO, iMAS (U.S.)",
+    "Current: Head, Global Marketing Association"
+  ],
+  "researchInstituteSuggestion": {
+    "text": "Giunchan R&D Center",
+    "descriptiveOnly": false,
+    "applied": true
+  }
+}

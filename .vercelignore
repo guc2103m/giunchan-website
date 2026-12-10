@@ -4,3 +4,10 @@
 review
 node_modules
 dist/editor-check.html
+
+docs
+review
+tmp
+.env*
+*.log
+**/*.test.mjs

@@ -1,3 +1,7 @@
+import {approvedGMKName} from '../lib/approved-wording.mjs';
+import {prepareEnglishInsights} from './english-insights-build.mjs';
+import {buildLocales} from './i18n-build.mjs';
+import {buildEnglishArticles} from './english-review-build.mjs';
 import {ingredientFAQBlocks} from './ingredient-faq.mjs';
 import {noteEditorial} from './note-editorial.mjs';
 import {noteDetail,noteSummary} from './note-detail.mjs';
@@ -155,4 +159,9 @@ optimizePerformance(root);
 
 fs.copyFileSync(path.join(root,'scripts/home-insights.js'),path.join(dist,'home-insights.js'));
 fs.copyFileSync(path.join(root,'scripts/readability.css'),path.join(dist,'readability.css'));
+buildLocales(root);
 buildCMS(root);
+buildEnglishArticles(root);
+prepareEnglishInsights(root);
+
+for(const route of ['/rnd/gmk/','/insights/gmk-material/']){const file=path.join(dist,route.slice(1),'index.html');fs.writeFileSync(file,approvedGMKName(fs.readFileSync(file,'utf8'),route));}

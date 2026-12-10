@@ -665,9 +665,32 @@
   "functions": {
     "api/content.js": {
       "includeFiles": ".cms-runtime/**"
+    },
+    "api/english-insights.js": {
+      "includeFiles": ".cms-runtime/english-insights/**"
     }
   },
   "rewrites": [
+    {
+      "source": "/en/insights/",
+      "destination": "/api/english-insights?route=/en/insights/"
+    },
+    {
+      "source": "/en/insights/:path+/",
+      "destination": "/api/english-insights?route=/en/insights/:path*/"
+    },
+    {
+      "source": "/en/newsroom/",
+      "destination": "/api/english-insights?route=/en/newsroom/"
+    },
+    {
+      "source": "/en/newsroom/:path+/",
+      "destination": "/api/english-insights?route=/en/newsroom/:path*/"
+    },
+    {
+      "source": "/en/home-insights.json",
+      "destination": "/api/english-insights?route=/en/home-insights.json"
+    },
     {
       "source": "/insights/",
       "destination": "/api/content?route=/insights/"
@@ -687,6 +710,17 @@
     {
       "source": "/sitemap.xml",
       "destination": "/api/content?route=/sitemap.xml"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
     }
   ]
 }
