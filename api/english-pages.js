@@ -11,7 +11,7 @@ export function createEnglishPagesHandler({readFile=read,loadPost,loadPosts,env=
  loadPosts??=async()=>{const r=await fetch(publicCMSConfig.url+'/rest/v1/posts?select=*&status=eq.published&category=in.(research-insight,research-data,newsroom)&limit=1000',{method:'GET',headers:{apikey:publicCMSConfig.key},signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error('Source list GET failed');return r.json();};
  return async(req,res)=>{
   const u=new URL(req.url,'http://local');let route=typeof req.query?.route==='string'?req.query.route:u.searchParams.get('route')||u.pathname;
-  route=route.replace(/^\/en(?=\/|$)/,'')||'/';if(!route.endsWith('/')&&!route.endsWith('.json'))route+='/';
+  route=route.replace(/\/+/g,'/').replace(/^\/en(?=\/|$)/,'')||'/';if(!route.endsWith('/')&&!route.endsWith('.json'))route+='/';
   res.setHeader('Cache-Control','no-store');res.setHeader('X-Robots-Tag','noindex,nofollow,noarchive');res.setHeader('X-Content-Type-Options','nosniff');
   if(!['GET','HEAD'].includes(req.method)){res.writeHead(405,{Allow:'GET, HEAD'});return res.end('Method not allowed');}
   if(!previewDraftsEnabled(env)){

@@ -23,6 +23,7 @@ test('Preview environment alone enables draft review; Production and forged clie
  assert.equal(previewDraftsEnabled({ENGLISH_LOCAL_REVIEW:'1'}),true);
  const denied=await request('/',{env:{VERCEL:'1',VERCEL_ENV:'production'},headers:{host:'preview.vercel.app','x-review-mode':'1'}});assert.equal(denied.status,404);assert.ok(!denied.body.includes('home-hero'));
  const allowed=await request('/');assert.equal(allowed.status,200);assert.equal(allowed.headers['X-Translation-Status'],'protected-preview-draft');assert.match(allowed.headers['X-Robots-Tag'],/noindex/);
+ assert.equal((await request('/?route=/en//')).status,200,'Vercel optional root wildcard can contribute a duplicate slash');
  assert.equal((await request('/',{method:'POST'})).status,405);assert.equal((await request('/',{method:'HEAD'})).body,'');
 });
 test('all CMS drafts detect changed source, hidden source and compiled-template tampering',async()=>{
