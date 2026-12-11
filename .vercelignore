@@ -11,3 +11,9 @@ tmp
 .env*
 *.log
 **/*.test.mjs
+REPORT.md
+PAGE-INVENTORY.md
+COMPANY-QUESTIONS.md
+PROPOSED-CHANGES.md
+DECISIONS.md
+FINAL-EN-REVIEW.md

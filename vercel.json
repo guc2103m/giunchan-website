@@ -6,6 +6,36 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/en/business/ingredients/gmk/",
+      "destination": "/en/business/ingredients/",
+      "statusCode": 308
+    },
+    {
+      "source": "/en/business/ingredients/liquid/",
+      "destination": "/en/business/ingredients/",
+      "statusCode": 308
+    },
+    {
+      "source": "/en/company/location/",
+      "destination": "/en/company/history/#CL01",
+      "statusCode": 308
+    },
+    {
+      "source": "/en/rnd/quality/",
+      "destination": "/en/business/development/",
+      "statusCode": 308
+    },
+    {
+      "source": "/en/products/cognican/",
+      "destination": "/en/products/cognikhan/",
+      "statusCode": 308
+    },
+    {
+      "source": "/en/newsroom/:slug/",
+      "destination": "/en/insights/press/:slug/",
+      "statusCode": 308
+    },
+    {
       "source": "/index.html",
       "destination": "https://www.guc.co.kr/",
       "statusCode": 308,
@@ -668,28 +698,23 @@
     },
     "api/english-insights.js": {
       "includeFiles": ".cms-runtime/english-insights/**"
+    },
+    "api/english-pages.js": {
+      "includeFiles": ".cms-runtime/**"
     }
   },
   "rewrites": [
     {
-      "source": "/en/insights/",
-      "destination": "/api/english-insights?route=/en/insights/"
+      "source": "/en/:path*/",
+      "destination": "/api/english-pages?route=/en/:path*/"
     },
     {
-      "source": "/en/insights/:path+/",
-      "destination": "/api/english-insights?route=/en/insights/:path*/"
-    },
-    {
-      "source": "/en/newsroom/",
-      "destination": "/api/english-insights?route=/en/newsroom/"
-    },
-    {
-      "source": "/en/newsroom/:path+/",
-      "destination": "/api/english-insights?route=/en/newsroom/:path*/"
+      "source": "/en/note-feed.json",
+      "destination": "/api/english-pages?route=/en/note-feed.json"
     },
     {
       "source": "/en/home-insights.json",
-      "destination": "/api/english-insights?route=/en/home-insights.json"
+      "destination": "/api/english-pages?route=/en/home-insights.json"
     },
     {
       "source": "/insights/",

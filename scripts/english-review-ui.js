@@ -15,5 +15,10 @@
     const zoom = dialog.querySelector('.certificate-zoom');
     zoom.addEventListener('click', () => { zoom.textContent = zoom.getAttribute('aria-pressed') === 'true' ? 'Fit to Screen' : 'Enlarge to Original Size'; });
     dialog.querySelector('.certificate-close').setAttribute('aria-label', 'Close');
+    dialog.addEventListener('close',()=>{zoom.textContent='Enlarge to Original Size';});
   }
+  const patentStatus=document.querySelector('.certificate-status');
+  if(patentStatus)document.querySelectorAll('[data-patent-filter]').forEach(button=>button.addEventListener('click',()=>{const count=[...document.querySelectorAll('.certificate-card')].filter(card=>!card.hidden).length;patentStatus.textContent=(button.dataset.patentFilter==='all'?'All Patent Certificates':button.getAttribute('aria-label'))+': '+count;}));
+  const searchCount=document.querySelector('#result-count');
+  if(searchCount){const refresh=()=>{const match=searchCount.textContent.match(/^(\d+)개의 글$/);if(match)searchCount.textContent=match[1]+' articles';};new MutationObserver(refresh).observe(searchCount,{childList:true,characterData:true,subtree:true});refresh();}
 })();

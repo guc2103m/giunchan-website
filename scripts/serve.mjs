@@ -1,4 +1,5 @@
 import englishInsightsHandler from '../api/english-insights.js';
+import englishPagesHandler from '../api/english-pages.js';
 import blogHandler from '../api/naver-blog.js';
 import editorHandler from '../api/editor.js';
 import contentHandler from '../api/content.js';
@@ -15,6 +16,7 @@ http.createServer((req,res)=>{
  let url;try{url=decodeURIComponent(new URL(req.url,'http://localhost').pathname);}catch{res.writeHead(400);return res.end();}
  if(url==='/api/english-insights'||url==='/api/english-insights/'){englishInsightsHandler(req,res);return;}
  const localized=parseLocale(url);
+ if(localized.locale==='en'&&!/\.(?:css|js|json|png|webp|jpg|pdf|txt|xml)$/.test(url)||url==='/en/note-feed.json'||url==='/en/home-insights.json'){englishPagesHandler(req,res);return;}
  if(process.env.ENGLISH_LOCAL_REVIEW==='1'&&!process.env.VERCEL&&localized.locale==='en'&&localized.path.startsWith('/insights/')&&englishReviewRoutes.includes(localized.path.endsWith('/')?localized.path:localized.path+'/')){
   if(!['GET','HEAD'].includes(req.method)){res.writeHead(405,{Allow:'GET, HEAD'});return res.end();}
   const draft=path.join(root,'../.cms-runtime/english-insights/review',localized.path==='/insights/'?'index.html':localized.path.split('/').filter(Boolean).at(-1)+'.html');

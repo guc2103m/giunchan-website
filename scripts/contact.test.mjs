@@ -25,6 +25,8 @@ test('contact validation, delivery outcomes and abuse protection',async()=>{
  process.env.VERCEL='1';process.env.VERCEL_ENV='production';
  assert.equal((await send(valid(),{headers:{origin:'https://www.guc.co.kr'}})).status,200);
  assert.equal((await send(valid(),{headers:{origin:'https://www.guc.co.kr.attacker.invalid'}})).status,403);
+ process.env.VERCEL_ENV='preview';captured=null;
+ const review=await send({...valid(),locale:'en'},{headers:{origin:'https://www.guc.co.kr'}});assert.equal(review.status,503);assert.equal(review.body.message,'This review site does not send inquiries.');assert.equal(captured,null);
  delete process.env.VERCEL;delete process.env.VERCEL_ENV;
  const success=await send(valid());assert.equal(success.status,200);assert.equal(success.body.ok,true);assert.equal(captured.reply_to,'test@example.com');assert.deepEqual(captured.to,['guc2203@guc.co.kr']);assert.ok(captured.subject.includes('GMK® 원료 문의'));assert.ok(captured.html.includes('&lt;script&gt;'));assert.ok(!captured.html.includes('<script>'));
  global.fetch=async()=>({ok:false,json:async()=>({message:'private provider detail'})});

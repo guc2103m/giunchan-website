@@ -5,6 +5,8 @@ import handler from '../api/content.js';
 import {optimizeImageHTML,renderBlocks,renderCard} from '../lib/content-render.mjs';
 import {undatedMigratedSlugs,publicDateFilter} from '../lib/content-migrations.mjs';
 import {normalizeLineEndings} from './test-text-integrity.mjs';
+import {approvedGMKName} from '../lib/approved-wording.mjs';
+import {companyConfirmations} from '../lib/company-confirmations.mjs';
 const resp=()=>({code:200,body:'',setHeader(){},writeHead(n){this.code=n;},end(s){this.body=String(s);}});
 for(const slug of undatedMigratedSlugs){
  const root=`content/cms-migrations/${slug}/`;
@@ -25,7 +27,7 @@ for(const slug of undatedMigratedSlugs){
   try{
    global.fetch=async()=>new Response(JSON.stringify([post]));
    const r=resp();await handler({url:`/insights/${slug}/`,method:'GET'},r);assert.equal(r.code,200);
-   assert.ok(r.body.includes(optimizeImageHTML(renderBlocks(post.content.blocks))));
+   assert.ok(r.body.includes(companyConfirmations(approvedGMKName(optimizeImageHTML(renderBlocks(post.content.blocks)),`/insights/${slug}/`),`/insights/${slug}/`)));
    const shell=await fs.readFile(`.cms-runtime/insights/${slug}/index.html`,'utf8');
    assert.equal(r.body.replace('<link rel="stylesheet" href="/cms-editorial.css">','').match(/<head>[\s\S]*?<\/head>/)[0],shell.match(/<head>[\s\S]*?<\/head>/)[0]);
    global.fetch=async()=>new Response('[]');const hidden=resp();await handler({url:`/insights/${slug}/`,method:'GET'},hidden);assert.equal(hidden.code,404);

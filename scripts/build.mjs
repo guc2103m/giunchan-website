@@ -1,4 +1,5 @@
 import {approvedGMKName} from '../lib/approved-wording.mjs';
+import {buildFullEnglish} from './full-english-build.mjs';
 import {prepareEnglishInsights} from './english-insights-build.mjs';
 import {buildLocales} from './i18n-build.mjs';
 import {buildEnglishArticles} from './english-review-build.mjs';
@@ -163,6 +164,7 @@ buildLocales(root);
 buildCMS(root);
 buildEnglishArticles(root);
 prepareEnglishInsights(root);
+buildFullEnglish(root);
 
 for(const route of ['/rnd/gmk/','/insights/gmk-material/']){
  const file=path.join(dist,route.slice(1),'index.html');

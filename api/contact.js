@@ -1,5 +1,5 @@
 import {createHash,createHmac,randomBytes} from 'node:crypto';
-import {TYPES,validate,FAILURE} from '../dist/contact-validation.js';
+import {TYPES,validate,FAILURE,FAILURE_EN} from '../dist/contact-validation.js';
 export const config={maxDuration:30};
 const salt=randomBytes(32),buckets=new Map(),inflight=new Set();
 const hash=value=>createHmac('sha256',salt).update(value).digest('hex');
@@ -16,7 +16,8 @@ export function makeEmail(data,submittedAt,env){
 }
 export default async function handler(req,res){
  res.setHeader('Cache-Control','no-store');res.setHeader('Content-Type','application/json; charset=utf-8');res.setHeader('X-Content-Type-Options','nosniff');
- const reply=(status,body)=>{res.statusCode=status;res.end(JSON.stringify(body));};
+ let locale='ko';
+ const reply=(status,body)=>{if(locale==='en'&&body.message===FAILURE)body.message=FAILURE_EN;res.statusCode=status;res.end(JSON.stringify(body));};
  if(req.method!=='POST'){res.setHeader('Allow','POST');return reply(405,{ok:false,message:FAILURE});}
  // Compare to trusted deployment names, never a caller-supplied Host header.
  const allowed=['https://www.guc.co.kr','https://giunchan-website.vercel.app',...['VERCEL_URL','VERCEL_PROJECT_PRODUCTION_URL'].map(k=>process.env[k]?`https://${process.env[k]}`:null)];
@@ -32,11 +33,14 @@ export default async function handler(req,res){
   else{let raw='';for await(const chunk of req){raw+=chunk;if(Buffer.byteLength(raw)>24000)return reply(413,{ok:false,message:FAILURE});}input=JSON.parse(raw);}
  }catch{return reply(400,{ok:false,message:FAILURE});}
  if(!input||Array.isArray(input)||typeof input!=='object')return reply(400,{ok:false,message:FAILURE});
- const {data,errors}=validate(input);
+ locale=input.locale==='en'?'en':'ko';
+ const {data,errors}=validate(input,locale);
  if(Object.keys(errors).length)return reply(400,{ok:false,message:FAILURE,errors});
  const now=Date.now(),submitted=Date.parse(input.submittedAt);
  if(input.website||!Number.isFinite(input.openedAt)||now-input.openedAt<2000||now-input.openedAt>86400000||!Number.isFinite(submitted)||Math.abs(now-submitted)>86400000||typeof input.requestId!=='string'||!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i.test(input.requestId))return reply(400,{ok:false,message:FAILURE});
  const env=process.env;
+ // A protected review deployment must never deliver a real external inquiry.
+ if(env.VERCEL_ENV==='preview')return reply(503,{ok:false,message:locale==='en'?'This review site does not send inquiries.':'검수용 사이트에서는 문의를 발송하지 않습니다.'});
  if(!env.RESEND_API_KEY||!env.CONTACT_FROM_EMAIL||!env.CONTACT_TO_EMAIL)return reply(503,{ok:false,message:FAILURE});
  if(env.VERCEL_ENV==='production'&&env.CONTACT_TO_EMAIL!=='guc2203@guc.co.kr')return reply(503,{ok:false,message:FAILURE});
  const key=createHash('sha256').update(input.requestId).digest('hex');
