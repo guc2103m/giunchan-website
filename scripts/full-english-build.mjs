@@ -40,7 +40,7 @@ export function buildFullEnglish(root){
  fs.writeFileSync(path.join(runtime,'feed.json'),JSON.stringify({...snapshot.feed,posts:feed}));
  manifest.resources=Object.fromEntries(['feed.json','home-insights.json'].map(file=>[file,fingerprint(fs.readFileSync(path.join(runtime,file),'utf8'))]));
  for(const [route,entry]of Object.entries(manifest.pages)){
-  entry.dependencies=['/insights/','/newsroom/','/'].includes(route)?Object.keys(manifest.posts).filter(r=>route==='/newsroom/'?r.startsWith('/insights/press/'):route==='/insights/'||!r.startsWith('/insights/press/')):route==='/gmk-note/'?Object.keys(manifest.pages).filter(r=>r.startsWith('/gmk-note/')&&r!=='/gmk-note/'):[];
+  entry.dependencies=route==='/'?snapshot.posts.filter(p=>p.category!=='newsroom').slice(0,2).map(postUrl):['/insights/','/newsroom/'].includes(route)?Object.keys(manifest.posts).filter(r=>route==='/insights/'||r.startsWith('/insights/press/')):route==='/gmk-note/'?Object.keys(manifest.pages).filter(r=>r.startsWith('/gmk-note/')&&r!=='/gmk-note/'):[];
   entry.sourceFingerprint=fingerprint({page:entry.sourceFingerprint,cms:manifest.posts[route]?.sourceFingerprint||null,collection:entry.dependencies.map(r=>manifest.posts[r]?.sourceFingerprint||manifest.pages[r].sourceFingerprint)});
   entry.translationFingerprint=fingerprint({html:entry.sha256,feed:route==='/gmk-note/'?feed:null,home:route==='/'?homeCards:null});
  }
