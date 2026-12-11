@@ -1374,7 +1374,7 @@
   "문의 제목은 문의 내용에 포함됩니다. 문의 정보는 담당 회사 이메일로 전달되며 별도 문의 데이터베이스에는 저장하지 않습니다.": "The inquiry title is included in the inquiry content. Inquiry information will be sent to the company's email address and will not be stored in a separate inquiry database.",
   "개인정보 관련 문의: guc2203@guc.co.kr": "Inquiries regarding personal information: guc2203@guc.co.kr",
   "기운찬 문의 양식에서 수집하는 개인정보의 항목, 문의 처리 목적, 보유 기간과 수집 동의에 관한 안내를 확인할 수 있습니다.": "In the Giunchan inquiry form, you can find information on the items of personal information collected, the purpose of inquiry processing, retention period, and consent to collection.",
-  "https://www.guc.co.kr/assets/optimized/insights/are-mushrooms-plants/버섯은식물일까_썸네일.png.webp": "https://www.guc.co.kr/assets/optimized/insights/are-mushrooms-plants/Are mushrooms a plant_thumbnail.png.webp",
+  "https://www.guc.co.kr/assets/optimized/insights/are-mushrooms-plants/버섯은식물일까_썸네일.png.webp": "https://www.guc.co.kr/assets/optimized/insights/are-mushrooms-plants/버섯은식물일까_썸네일.png.webp",
   "이메일 발송에는 Resend, 웹사이트와 접수 API 운영에는 Vercel을 이용합니다. 문의 처리 완료 후 1년이 지난 접수 이메일은 회사 담당자가 삭제합니다.": "We use Resend for email sending, and Vercel for website and reception API operations. Emails received more than one year after the inquiry has been processed will be deleted by the company representative.",
   "식재료나 유통상 채소와 함께 분류되기도 하지만, 생물학적으로는 식물이 아니라 균계에 속합니다.": "Although it is sometimes classified with vegetables as a food ingredient or in distribution, it is biologically not a plant but belongs to the fungus kingdom.",
   "균사체는 버섯의 뿌리인가요?": "Is mycelium the root of a mushroom?",

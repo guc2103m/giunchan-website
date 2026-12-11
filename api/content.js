@@ -9,6 +9,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {escape,renderCard,renderArticle,renderBlocks,postUrl,optimizeImageHTML} from '../lib/content-render.mjs';
 import {publicCMSConfig} from '../lib/content-config.mjs';
+import {publishedRoutes,publicationSitemap} from '../lib/english-publication.mjs';
+import {sourceFingerprint} from '../lib/insights-translations.mjs';
 
 const root=path.resolve(process.cwd(),'.cms-runtime');
 function config(){const url=process.env.SUPABASE_URL||publicCMSConfig.url;const key=process.env.SUPABASE_PUBLISHABLE_KEY||publicCMSConfig.key;if(!/^https:\/\/[a-z0-9]+\.supabase\.co$/.test(url))throw new Error('Invalid CMS URL');return {url,key};}
@@ -26,6 +28,7 @@ export function articleDocument(shell,post,assets,origin){const canonical=origin
  const head=synchronize?'<title>'+escape(articleTitle)+'</title><meta name="description" content="'+escape(description)+'">'+seoHead(postUrl(post),articleTitle,description,body,structured).replace(/<link rel="icon"[^>]*>/,'')+'<link rel="stylesheet" href="/cms.css">':`<title>${escape(title)}${post.category==='newsroom'?' | 미디어자료':''} | 기운찬</title><meta name="description" content="${escape(post.seo_description||post.summary)}"><link rel="canonical" href="${escape(canonical)}"><meta property="og:type" content="article"><meta property="og:title" content="${escape(post.title)}"><meta property="og:description" content="${escape(post.summary)}"><meta property="og:url" content="${escape(canonical)}"><script type="application/ld+json">${JSON.stringify(schema).replaceAll('<','\\u003c')}</script><link rel="stylesheet" href="/cms.css">`;
  return shell.replace(/<title>[\s\S]*?<\/title>/g,'').replace(/<meta\s+(?:name="description"|property="og:[^"]+")[^>]*>/g,'').replace(/<link\s+rel="canonical"[^>]*>/g,'').replace(/<meta\s+name="twitter:[^"]+"[^>]*>/g,tag=>synchronize?'':tag).replace(/<meta\s+name="robots"[^>]*>/g,tag=>synchronize?'':tag).replace(/<script\s+type="application\/ld\+json">[\s\S]*?<\/script>/g,'').replace('</head>',()=>head+'</head>').replace(/<main id="main">[\s\S]*?<\/main>/,()=>`<main id="main">${body}</main>`);}
 export default async function handler(req,res){const u=new URL(req.url,'http://local');let route=((typeof req.query?.route==='string'?req.query.route:null)||u.searchParams.get('route')||u.pathname).replace(/\/+/g,'/');if(route!=='/sitemap.xml'&&!route.endsWith('/'))route+='/';const end=res.end.bind(res);res.end=(body,...args)=>end(typeof body==='string'&&body.includes('<html')?localizeHTML(approvedGMKName(body,route),route,'ko'):body,...args);const action=u.searchParams.get('action');res.setHeader('X-CMS-Status','ok');res.setHeader('X-CMS-Route',encodeURIComponent(route));res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');
+ if(process.env.VERCEL_ENV==='preview')res.setHeader('X-Robots-Tag','noindex,nofollow,noarchive');
  if(req.method!=='GET'){res.writeHead(405,{Allow:'GET'});return res.end('Method not allowed');}
  try{
   if(action==='config'){const c=config();res.setHeader('Content-Type','application/json');const reservedSlugs=JSON.parse(await fs.readFile(path.join(root,'cms-reserved.json'),'utf8'));return res.end(JSON.stringify({...c,reservedSlugs,migratedSlugs}));}
@@ -43,7 +46,13 @@ export default async function handler(req,res){const u=new URL(req.url,'http://l
    res.setHeader('Cache-Control','private, no-cache');const etag=r.headers.get('etag');if(etag)res.setHeader('ETag',etag);if(etag&&req.headers?.['if-none-match']===etag){res.writeHead(304);return res.end();}res.setHeader('Content-Type',mime);if(mime==='application/pdf')res.setHeader('Content-Disposition','inline');return res.end(Buffer.from(await r.arrayBuffer()));
   }
   if(route==='/sitemap.xml'){
-   let base=await fs.readFile(path.join(root,'sitemap.xml'),'utf8');base=base.replace(/<url>[\s\S]*?<\/url>/g,item=>migratedRoutes.some(route=>item.includes(route))?'':item);const posts=await (await supabase('/rest/v1/posts?select=slug,category,updated_at&status=eq.published&'+publicDateFilter()+'&limit=1000')).json();const origin=process.env.SITE_ORIGIN||'https://www.guc.co.kr';const additions=posts.map(p=>`<url><loc>${xmlEscape(origin+postUrl(p))}</loc><lastmod>${xmlEscape(p.updated_at)}</lastmod></url>`).filter(s=>!base.includes(s.match(/<loc>(.*?)<\/loc>/)[1])).join('');res.setHeader('Content-Type','application/xml');return res.end(base.replace('</urlset>',additions+'</urlset>'));
+   let base=await fs.readFile(path.join(root,'sitemap.xml'),'utf8');base=base.replace(/<url>[\s\S]*?<\/url>/g,item=>migratedRoutes.some(route=>item.includes(route))?'':item);const posts=await (await supabase('/rest/v1/posts?select=slug,category,updated_at&status=eq.published&'+publicDateFilter()+'&limit=1000')).json();const origin=process.env.SITE_ORIGIN||'https://www.guc.co.kr';const additions=posts.map(p=>`<url><loc>${xmlEscape(origin+postUrl(p))}</loc><lastmod>${xmlEscape(p.updated_at)}</lastmod></url>`).filter(s=>!base.includes(s.match(/<loc>(.*?)<\/loc>/)[1])).join('');
+   let english='';if(process.env.VERCEL_ENV==='production'){
+    const manifest=JSON.parse(await fs.readFile(path.join(root,'english-pages/manifest.json'),'utf8'));
+    const candidates=publishedRoutes(manifest).filter(r=>manifest.pages[r].cms);
+    if(candidates.length){const current=await(await supabase('/rest/v1/posts?select=*&status=eq.published&'+publicDateFilter()+'&limit=1000')).json();english=publicationSitemap(origin,candidates.filter(r=>{const row=current.find(p=>p.id===manifest.posts[r].id);return row&&sourceFingerprint(row)===manifest.posts[r].sourceFingerprint;}));}
+   }
+   res.setHeader('Content-Type','application/xml');return res.end(base.replace('</urlset>',additions+english+'</urlset>'));
   }
   if(!/^\/(insights|newsroom)(\/[-a-z0-9]+)*\/$/.test(route)){res.writeHead(404);return res.end('Not found');}
   const isList=route==='/insights/'||route==='/newsroom/';const existing=await readHTML(route);
