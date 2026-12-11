@@ -8,6 +8,7 @@ import {postUrl} from '../lib/content-render.mjs';
 import {renderCard} from '../lib/content-render.mjs';
 import {copyeditEnglish,refineEnglishText} from '../lib/copyedit-english.mjs';
 import {publicationSourceFingerprint} from '../lib/english-publication.mjs';
+import {marketingHeadlines} from '../lib/marketing-headlines.mjs';
 export function buildFullEnglish(root){
  const previousTemplateMode=process.env.ENGLISH_TEMPLATE_BUILD;process.env.ENGLISH_TEMPLATE_BUILD='1';
  const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
@@ -31,6 +32,7 @@ export function buildFullEnglish(root){
   html=html.replace(/<meta name="robots"[^>]*>/g,'<meta name="robots" content="noindex,nofollow,noarchive">');
   html=html.replace(/(<a\b[^>]*href="https:\/\/research\.fs\.usda\.gov\/download\/treesearch\/\d+\.pdf"[^>]*>)([\s\S]*?)(<\/a>)/gi,(_,open,label,close)=>open+label+' <small lang="en">(English PDF)</small>'+close);
   html=copyeditEnglish(html,companyConfirmations(source,route),route);
+  html=marketingHeadlines(html,companyConfirmations(source,route),route);
   const filename=route==='/'?'home.html':route.slice(1,-1).replaceAll('/','__')+'.html';
   fs.writeFileSync(path.join(runtime,filename),html);
   manifest.pages[route]={file:filename,sha256:fingerprint(html),sourceFingerprint:publicationSourceFingerprint(companyConfirmations(source,route)),cms:Boolean(manifest.posts[route]),status:'draft',publish_approved:false};
@@ -40,7 +42,7 @@ export function buildFullEnglish(root){
  fs.writeFileSync(path.join(runtime,'feed.json'),JSON.stringify({...snapshot.feed,posts:feed}));
  manifest.resources=Object.fromEntries(['feed.json','home-insights.json'].map(file=>[file,fingerprint(fs.readFileSync(path.join(runtime,file),'utf8'))]));
  for(const [route,entry]of Object.entries(manifest.pages)){
-  entry.dependencies=route==='/'?snapshot.posts.filter(p=>p.category!=='newsroom').slice(0,2).map(postUrl):['/insights/','/newsroom/'].includes(route)?Object.keys(manifest.posts).filter(r=>route==='/insights/'||r.startsWith('/insights/press/')):route==='/gmk-note/'?Object.keys(manifest.pages).filter(r=>r.startsWith('/gmk-note/')&&r!=='/gmk-note/'):[];
+  entry.dependencies=route==='/'?snapshot.posts.filter(p=>p.category!=='newsroom').slice(0,2).map(postUrl):['/insights/','/newsroom/'].includes(route)?Object.keys(manifest.posts).filter(r=>route==='/insights/'||r.startsWith('/insights/press/')):route==='/gmk-note/'?feed.map(p=>'/gmk-note/'+p.slug+'/').filter(r=>manifest.pages[r]):[];
   entry.sourceFingerprint=fingerprint({page:entry.sourceFingerprint,cms:manifest.posts[route]?.sourceFingerprint||null,collection:entry.dependencies.map(r=>manifest.posts[r]?.sourceFingerprint||manifest.pages[r].sourceFingerprint)});
   entry.translationFingerprint=fingerprint({html:entry.sha256,feed:route==='/gmk-note/'?feed:null,home:route==='/'?homeCards:null});
  }

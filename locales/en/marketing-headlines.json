@@ -1,0 +1,687 @@
+{
+  "version": 1,
+  "pages": {
+    "/": [
+      {
+        "id": 1,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "2c2acfbcac8e5f08681d9d2b79200f81616d62751b288238ca31569da919ad9d",
+        "beforeHash": "6bf5caeb051240204cf7ebce6250d19a79df6d72da51a42d56a32e31274ea9c5",
+        "value": "A deeper understanding of nature.\nIts potential, revealed through science."
+      },
+      {
+        "id": 2,
+        "index": 2,
+        "tag": "h2",
+        "sourceHash": "1ac689e360efe99834424d67a18344cb6b6ecc1e22d27e5f8e75cb30adc78033",
+        "beforeHash": "c6bf6eabac9ab909b75590b7ca18095c761a6bb9b1ef034ac18c95a19822cca3",
+        "value": "A decade of research. A foundation for what comes next."
+      },
+      {
+        "id": 3,
+        "index": 5,
+        "tag": "h2",
+        "sourceHash": "50633e87099d9016d494722a6c6579dfb627395ebdbe8465fcd27882a2aa39fd",
+        "beforeHash": "d0eb7fdbfac6663158b61763ca021ea5d01ee6addb87e91bd20846616a782e9c",
+        "value": "GMK®: Bringing mushroom research to industry."
+      },
+      {
+        "id": 4,
+        "index": 8,
+        "tag": "h2",
+        "sourceHash": "4367999a0ee78864dc8a420d1b7e910511b1dfce743b7a2cffaa1a35ce8c8575",
+        "beforeHash": "3d855059ae350efde0503c711d2666c0f911a3262d666caf75626351e05f8d8e",
+        "value": "Every next step begins with evidence."
+      },
+      {
+        "id": 5,
+        "index": 16,
+        "tag": "h2",
+        "sourceHash": "2820a1bc5091a094b313bdc04e7ed6a2e17bbb4975725a67b74fdf217f4dcb6a",
+        "beforeHash": "02283fa5d22fed7b2fd553d9ddc6153ef0dce20f84d7ee5afedf2ee907ded368",
+        "value": "From research to ingredients. From ingredients to everyday life."
+      },
+      {
+        "id": 6,
+        "index": 17,
+        "tag": "h3",
+        "sourceHash": "843d16b1346b180b0d2cf029e7c087cd37620b37e59cae8b2207f0ebbcc7eb4f",
+        "beforeHash": "3420ae2d3fc47ad393492336d49e277e1a95dc04289b48d0ad1f626cf7289348",
+        "value": "Bring GMK® into your next product."
+      },
+      {
+        "id": 7,
+        "index": 19,
+        "tag": "h3",
+        "sourceHash": "5439fbe8f39dda85f480552fcaf01404e789bb4c0dc24bced0335df2c5941c35",
+        "beforeHash": "6999b262a3a54a7ec3768ba3d26a4e4e8e0eb87506380f6cfb56f55ad8ebbf90",
+        "value": "Meet dodoon. Research, brought into everyday life."
+      },
+      {
+        "id": 8,
+        "index": 21,
+        "tag": "h2",
+        "sourceHash": "31dc5072ea25ffd4c9a0937cd05bbb9268ea0fe2c1a79cb93a43eea32b68dfed",
+        "beforeHash": "9b0553c614faff4d4cd4729fc1727308c6f9901e5eb8a44f7248c987cc258f1a",
+        "value": "Research that lays the groundwork for growth."
+      },
+      {
+        "id": 9,
+        "index": 24,
+        "tag": "h2",
+        "sourceHash": "207c4f5865292cded24fe9a927351ae0b595b012bbb14f9dfa9e6f0a521a8268",
+        "beforeHash": "239b7620cd5873fbd49c3b7e7caa1b3b869240e357256a303a38c35984bc00d7",
+        "value": "Inspired by nature. Rooted in our community."
+      },
+      {
+        "id": 10,
+        "index": 27,
+        "tag": "h2",
+        "sourceHash": "7cb6a1a8765e989e413f9d2673059d789118e7407380fa83a246b3afcf2cc889",
+        "beforeHash": "4229610a8be71be4dc79c34890a940c7ad837a3f286d91f7ac964f92ac5b70bb",
+        "value": "Inside Giunchan: Research, ideas and news."
+      },
+      {
+        "id": 11,
+        "index": 30,
+        "tag": "h2",
+        "sourceHash": "0d135db17bcbd083412daf545732d049506c593173d363dd3da68f56c127106f",
+        "beforeHash": "0b0808898c81da0582f9e74a865b5f310577052a0e3a992dc51a9b423a765cc1",
+        "value": "Let’s shape your next product together."
+      }
+    ],
+    "/company/": [
+      {
+        "id": 12,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "74970fb9230aca23bea1b110a04c102e3720543f5b67452920e0af9274de8a66",
+        "beforeHash": "7347e534d20718358ce902a9fa6cd98f2c2ec8ff08f4939f5b31b5363a13e6ff",
+        "value": "Exploring nature. Creating value for industry and everyday life."
+      },
+      {
+        "id": 13,
+        "index": 3,
+        "tag": "h3",
+        "sourceHash": "8340411bdee1089277b4bab1870205fe85a5902f3e77f826bcf02419753be07c",
+        "beforeHash": "bd9e39eb132b9d21ebeca5627c7994ca3bb2a788fb70d3130473bcb7c71412b7",
+        "value": "Research at our core. Since 2015."
+      },
+      {
+        "id": 14,
+        "index": 7,
+        "tag": "h2",
+        "sourceHash": "d5dae2389f24d3d22e9a2eb6e79bce76b164f1d03eed8c3da7d2f97acfc540b2",
+        "beforeHash": "26a83ca1de4c04658bdf5222b7991438a85b8af4763ce7e0a72317d9ea28e459",
+        "value": "Our focus. From cultivation to collaboration."
+      },
+      {
+        "id": 15,
+        "index": 17,
+        "tag": "h3",
+        "sourceHash": "9fe73f13856a46db1830e01c9a67e51b660b0cc05da63588aa1ef1a3ed8dd04f",
+        "beforeHash": "c1f04aea0b3495f9488f7e1d4f6442e8d2cc2cbfdfddbe6de1f328023c1cda58",
+        "value": "“We value depth over speed, and evidence over trends.”"
+      },
+      {
+        "id": 16,
+        "index": 22,
+        "tag": "h3",
+        "sourceHash": "6a5555aff2c3a497e228501410e61f2efb05726439f6bfe6e2f3c7feb7852f44",
+        "beforeHash": "2f4c311ca5c21618d520a525001e6b1a58ccba569ff822eea317475469a856c8",
+        "value": "Our vision: Bringing GMK® to the world."
+      },
+      {
+        "id": 17,
+        "index": 24,
+        "tag": "h3",
+        "sourceHash": "4039a962a10070fa3337387002ad0fa5973d9ad882bb602d8b31b3a555eb1bec",
+        "beforeHash": "610896251b62648f52702b5586d0ece4e6fb0b54f4a826660e74b5d702fe99f6",
+        "value": "Our mission: Build the evidence. Expand the applications."
+      },
+      {
+        "id": 18,
+        "index": 61,
+        "tag": "h3",
+        "sourceHash": "75a07338bf4614dac7b1f778fbc0166c194e3b8f5182e350e73ce10dd25e3492",
+        "beforeHash": "8d43ca8db0d75eaca7c669da1b077dd50448918ac04d5a63d38fcd82a2d0dfe9",
+        "value": "Research is where we began. It’s what drives us forward."
+      },
+      {
+        "id": 19,
+        "index": 64,
+        "tag": "h3",
+        "sourceHash": "cfe6eace6bbf8a39955b9a23a8e3c716f32bfe1d0e6fb968af5b50a352f76302",
+        "beforeHash": "4905a2ff437eab201b669a5864add6ccf7a524b4bb89e4702e3048ae71520344",
+        "value": "A closer look at the material. A clearer view of its potential."
+      }
+    ],
+    "/company/history/": [
+      {
+        "id": 20,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "0cf205dd25939e28702e339391b8f089ccb177d6dbbb16e20e2de02674cc43c3",
+        "beforeHash": "4555c9f16d9e804f4217665a197f9724d8d884f84f141f693f355515809ffee7",
+        "value": "A decade of discovery. The making of Giunchan."
+      },
+      {
+        "id": 21,
+        "index": 2,
+        "tag": "h2",
+        "sourceHash": "9a55f99faf6cdc30ee5a6e9f80cda2cdd487ea31b3d8a46d64ec20e323e30aee",
+        "beforeHash": "8a97fed2c0f8d1552a56098a990ecf4964c4a3264ca1ce9d40d660ed16ee2519",
+        "value": "Milestones in research and growth."
+      },
+      {
+        "id": 22,
+        "index": 19,
+        "tag": "h3",
+        "sourceHash": "3718f5dbbe43816b774d6f20e6bce007207fc7225dd51f5c9a36f5a161b8ae95",
+        "beforeHash": "f933b5a4d9e388d19a2cb55c1ed81b3898ee51db353b4bd51d408da5edd5bead",
+        "value": "Find us in Cheonan."
+      }
+    ],
+    "/company/sustainability/": [
+      {
+        "id": 23,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "207c4f5865292cded24fe9a927351ae0b595b012bbb14f9dfa9e6f0a521a8268",
+        "beforeHash": "239b7620cd5873fbd49c3b7e7caa1b3b869240e357256a303a38c35984bc00d7",
+        "value": "Inspired by nature. Rooted in our community."
+      },
+      {
+        "id": 24,
+        "index": 2,
+        "tag": "h2",
+        "sourceHash": "a5b1b186241c632a8ad62cde3f6af54d2cb79a9bf9f2d4b94000292ceeebd64a",
+        "beforeHash": "96a51ca6c6729ed5044e148faa0f3cc0c06601768c59e7c479f3731af0e51442",
+        "value": "Our research begins with nature."
+      },
+      {
+        "id": 25,
+        "index": 8,
+        "tag": "h3",
+        "sourceHash": "c6903ef113f7aa337cfd54d2e7c4a5b49948356563b9d4ee2d60d76a423c924b",
+        "beforeHash": "441ec5a6c02dd3eb73d256c90dce994991971deb51a56b4c0e93b183c6600fdf",
+        "value": "Local grains. The beginning of GMK®."
+      },
+      {
+        "id": 26,
+        "index": 13,
+        "tag": "h3",
+        "sourceHash": "4de531eaf0125e8b1cae070426b395766295c5cd38e6a1b6462e6a69fec81b15",
+        "beforeHash": "7b681c4b2de843e5903b68e98e3d0e155189b1e7af608225c769da92fe495e8d",
+        "value": "Different mycelia. One carefully controlled environment."
+      },
+      {
+        "id": 27,
+        "index": 16,
+        "tag": "h2",
+        "sourceHash": "6f520da08e6d39cbe24cf38511cf44cfd0de494dcfccdb37a81afebbe1385d51",
+        "beforeHash": "09f1f03d8018bae27218fdb54f9fa7c6046f4cdcefe5178a8c1fb633f13a1372",
+        "value": "Care in the choices we make every day."
+      }
+    ],
+    "/rnd/": [
+      {
+        "id": 28,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "737615a08730583ff10a6a6fc1ca8ad7764fb51d92959a3a93d283436b83f126",
+        "beforeHash": "1ec0ff0a6db3ff4712530b11f444c415018073abb0abe47dc6c9148bc7326d72",
+        "value": "Cultivating mycelia. Exploring what comes next."
+      },
+      {
+        "id": 29,
+        "index": 2,
+        "tag": "h2",
+        "sourceHash": "13fb0c16b714d8c361bc37f262eeab0fcf474f5c127e0693c2fa2b3e86fb4d22",
+        "beforeHash": "2367b8c5891856525544ab4d687d2ac0757c9a1e29a8b30895323aef59325a9a",
+        "value": "Three research priorities. One connected approach."
+      },
+      {
+        "id": 30,
+        "index": 9,
+        "tag": "h2",
+        "sourceHash": "e8194b80504456e1ee6d062ed61545b2f5662007becd4c7c89d4119cc6053776",
+        "beforeHash": "54e33c73d8045d4d79e0be5e5e72f6d3ed8a07f299376c58b74e65f1995b6614",
+        "value": "Where our research stands today."
+      },
+      {
+        "id": 31,
+        "index": 31,
+        "tag": "h2",
+        "sourceHash": "3dc7cec530c33b19e1e051a7ba417edbf21919ae4366ea9b3e0cc9af54184488",
+        "beforeHash": "fe36a9974784d3c9eb6eb20a2ab93a947f81d90dcbce0d1e11a9e3a911be3c32",
+        "value": "Explore the science behind GMK®."
+      }
+    ],
+    "/rnd/gmk/": [
+      {
+        "id": 32,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "82209c64a9900ee6201453262e279058e8bbf00ef09e91b6aacedb701689dc34",
+        "beforeHash": "c7d32cad82a7785b5f04923f73f8ec932e49ac07bbbee2ae39c13a9adc80a4fd",
+        "value": "Different growing needs. One cultivation environment."
+      },
+      {
+        "id": 33,
+        "index": 5,
+        "tag": "h3",
+        "sourceHash": "894da8ca0bdd2868d2df1b5f9ee6093c1b9f2587462fe812259253b23a5d5377",
+        "beforeHash": "cbd0218e857cafe3dbb3651dfada68d8bf397748fd58bd0db322e1ed984f63e1",
+        "value": "Growing together. From the very start."
+      },
+      {
+        "id": 34,
+        "index": 8,
+        "tag": "h2",
+        "sourceHash": "62e1d6da5c951d3265338a037db2b850ada1035eaf3e9bd081ddef627b05e3d7",
+        "beforeHash": "4c4c2d2a68e940fdb97aa7a14b1108bfc60457add30bd7026ef6464beaecdc25",
+        "value": "Distinct mushroom mycelia. Cultivated together."
+      },
+      {
+        "id": 35,
+        "index": 22,
+        "tag": "h2",
+        "sourceHash": "ab45e471af5f7e2aeb6a3be1c7fa88b89820b2541392522bd123b79d2580eac8",
+        "beforeHash": "b59a096def1ae154e8fcd0dd325599e77e161ce7321d0c1bd6a8717113f5289c",
+        "value": "Three technologies behind one cultivation process."
+      },
+      {
+        "id": 36,
+        "index": 47,
+        "tag": "h3",
+        "sourceHash": "c66434a7bf3bc9004721c310b1dd8dceabd784bcaeef861bc67bbf67083bbc7c",
+        "beforeHash": "eac7ce4b822279fb0c8821782232b33ae87f701c57e558eba775a4c1a25dd6eb",
+        "value": "From cultivation expertise to ingredient possibilities."
+      },
+      {
+        "id": 37,
+        "index": 63,
+        "tag": "h3",
+        "sourceHash": "2d03c9b4b944ef5a93f94e80fd9eedf35e4a8703594acb2cbb3ddeec05020631",
+        "beforeHash": "8273e219652164f4609a422409b85cf2f05f1f24839d284bc60787637a8f1e9d",
+        "value": "Find the GMK® format for your formulation."
+      }
+    ],
+    "/rnd/evidence/": [
+      {
+        "id": 38,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "4c638eb904e8719a83b91f76e5291f6cce77774b595eeae5b719239630c68360",
+        "beforeHash": "5c35f2be279647efa46ee7131762d8d9d54e2b29fcb80065b9b5fe150371bbea",
+        "value": "Exploring mycelia’s potential. Building the evidence."
+      },
+      {
+        "id": 39,
+        "index": 2,
+        "tag": "h2",
+        "sourceHash": "0f778ae4f8c4ea787b2ff95caaad906935d3936fb66b294f1bd1e0cf7d54d271",
+        "beforeHash": "363ad02ea9025a7a61cb4020147407b39c1ef941e0c44e0282f02c6d99747f3a",
+        "value": "A decade of inquiry. A growing body of evidence."
+      },
+      {
+        "id": 40,
+        "index": 7,
+        "tag": "h3",
+        "sourceHash": "1a83800d006308341332472c9092fca4eec796200c519751401e9d0102ce27d5",
+        "beforeHash": "91958c86fc09859b6a8c34a09cb72c969be2a272b497510d0cfdc09020c6eda4",
+        "value": "Connecting research with product development."
+      }
+    ],
+    "/rnd/patents/": [
+      {
+        "id": 41,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "3ba42e4e8dd09a0bddf76d53dcafac38b0d144377729dce60f37fadb3ea4b6ed",
+        "beforeHash": "3a5adfe9be6246f164e42eba538359a44c4ed0ee5ae53b0847ebcc736c621d3f",
+        "value": "The intellectual property behind our technology."
+      }
+    ],
+    "/business/": [
+      {
+        "id": 42,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "0ec427b807b91e4cd51107d1f645eb043b4fc52e192c3ea52a4c3519d0b1f891",
+        "beforeHash": "58e7033f282d3d0c338662e8437a4bb573ff556f9f09097157b671e167466a0b",
+        "value": "Your next product starts with the right ingredient."
+      },
+      {
+        "id": 43,
+        "index": 4,
+        "tag": "h3",
+        "sourceHash": "e9bdc1634dc5ec494aaaef16f469947802f11348f4a1156a72e96a6624453972",
+        "beforeHash": "a84da4aa6b26f85cbc3f29303b559b1daec07b2c791b359c32de4c36c5fef5c1",
+        "value": "Explore what GMK® can bring to your formulation."
+      },
+      {
+        "id": 44,
+        "index": 8,
+        "tag": "h3",
+        "sourceHash": "2070629bdd35018e314a7fc06ed0bc169565f3784428ad574746272075a593a7",
+        "beforeHash": "6d57f4bdb365f0bd6b7d36bde36d5a1177799041eec328cc94a6579e1745ac1d",
+        "value": "From first idea to finished product. Developed together."
+      },
+      {
+        "id": 45,
+        "index": 20,
+        "tag": "h3",
+        "sourceHash": "bc3ac364efe8f7110b5cb9734fb5887fe02488ad7c81c9428eb6162e3a9bd349",
+        "beforeHash": "ffe4fab2cba03066ae776af4586fa52491f9dba671b43149f6068e34ee72908b",
+        "value": "Meet dodoon. A place for our research in everyday life."
+      },
+      {
+        "id": 46,
+        "index": 24,
+        "tag": "h3",
+        "sourceHash": "30e363bde03e9021fcfb313917a8e5596c2f919239930a20e67e51b71754cd1e",
+        "beforeHash": "181b4ee69d7abee6388fe0ea2d95a7066cfe427d7978aac56e57d52531a711aa",
+        "value": "New markets begin with new partnerships."
+      }
+    ],
+    "/business/ingredients/": [
+      {
+        "id": 47,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "648b164c3b847a6bd015fd3a2d0591d877ba5901e1b15a3b5cd15e33ea9fe657",
+        "beforeHash": "94e7173520aba2989cd37ca9271ac64b14551b14946bd076d15892f9bff46972",
+        "value": "GMK®. In the form your product needs."
+      },
+      {
+        "id": 48,
+        "index": 2,
+        "tag": "h2",
+        "sourceHash": "945a0ad2d1192f31817f13af87abed6bbd025a9617c07cff9f6c27f152abe3e6",
+        "beforeHash": "b44b37eb56d3215ff9eeb92c8e308cabd38430e10e78153f615d81d8ca29a6e9",
+        "value": "One material platform. Three ingredient formats."
+      },
+      {
+        "id": 49,
+        "index": 23,
+        "tag": "h2",
+        "sourceHash": "0d521cf0573e101dc29430b77ca904099dc0b47dd81102510fc01b144322cac3",
+        "beforeHash": "e968176f01e52af5af9a16505641ab34b1b5a3dedc32eb10832ecc7e9058e030",
+        "value": "Find the right GMK® format for your product."
+      },
+      {
+        "id": 50,
+        "index": 27,
+        "tag": "h3",
+        "sourceHash": "2cb7a6d74ecb55ff3a3bb90feeddda112589b462c723c1ff0995944275eb3926",
+        "beforeHash": "ab598c379447b8de940d767f2dc62e522a3f48d6d1cdc7ad08546ea3c7d89a0b",
+        "value": "Let’s find the right fit for your formulation."
+      }
+    ],
+    "/business/ingredients/extract/": [
+      {
+        "id": 51,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "7d9500471a621afba8e766baf6654d862d31595973b407fe1df42d0b85e7604f",
+        "beforeHash": "d858cfbce174b0479bfe5bb48cf647acae5dabea8a1b7786f019031a4e7cc084",
+        "value": "Explore GMK® in extract powder form."
+      },
+      {
+        "id": 52,
+        "index": 11,
+        "tag": "h3",
+        "sourceHash": "2cb7a6d74ecb55ff3a3bb90feeddda112589b462c723c1ff0995944275eb3926",
+        "beforeHash": "ab598c379447b8de940d767f2dc62e522a3f48d6d1cdc7ad08546ea3c7d89a0b",
+        "value": "Let’s discuss GMK® extract for your product."
+      }
+    ],
+    "/business/development/": [
+      {
+        "id": 53,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "00af68d6d0924cb6e40e127cb1fe314a962a4bd178c1a86adfdd52a4f47241b7",
+        "beforeHash": "0adca2ac721623807850b0ae3a44826ab593e34afef6ca5309341ea2bd5d64cc",
+        "value": "Your product idea. Our ingredient expertise."
+      },
+      {
+        "id": 54,
+        "index": 2,
+        "tag": "h2",
+        "sourceHash": "e2628c79a2ef6e398394ec163058a8b91f84d8ec08d6e44c4371e36ad8a70917",
+        "beforeHash": "a2f5fbe533f0917bab6c804abbbc01cbcc2a9fe199ed24dc2229ec06a7aaa625",
+        "value": "From concept to delivery. A shared process."
+      },
+      {
+        "id": 55,
+        "index": 15,
+        "tag": "h2",
+        "sourceHash": "192a10dd931b04fc8a355a248cb8d25084f330d24de194e589e7136d2803512f",
+        "beforeHash": "27272489610a621fc7825019fcb2e8b4386abd0690c1d37b30457fc01c018abd",
+        "value": "Think beyond the prototype."
+      },
+      {
+        "id": 56,
+        "index": 27,
+        "tag": "h3",
+        "sourceHash": "b8d62fb37175a3838f56033e1fc95d45203e55ca6ed8e5b96d7ceb87ac770bf4",
+        "beforeHash": "87b17c13015d5ad50ea0e6077cec1943026a881ee7dc8f21864b2d6ec13b169f",
+        "value": "Ingredient expertise meets manufacturing know-how."
+      },
+      {
+        "id": 57,
+        "index": 61,
+        "tag": "h2",
+        "sourceHash": "e13b5567e0f7692d5ac8bb1c7836aa879b9349834a8e06841ac8bd05e1d2dae6",
+        "beforeHash": "8ae0150704e407dc7c44c1ab318e6f618afbdfd0f538fd039d292702d0efef43",
+        "value": "Let’s turn your idea into a product."
+      }
+    ],
+    "/ir/": [
+      {
+        "id": 58,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "48207e801a666888a34c30469cab46b1296185686af32c0b9bf4d8e6d460febb",
+        "beforeHash": "1e17610c155fd215c2672e61273ebf725a4f0b94e46cf3f79a9df6a260c6f012",
+        "value": "A foundation in research. A vision for growth."
+      },
+      {
+        "id": 59,
+        "index": 2,
+        "tag": "h2",
+        "sourceHash": "b903565cff4f00981868ca13f4d947c98ff6d1b4b03d149843bc058909b60562",
+        "beforeHash": "8bf69100b45a4689a34073289a9bc3f5e037025a8240867e42701fc7f84feb72",
+        "value": "Four foundations for our next chapter."
+      },
+      {
+        "id": 60,
+        "index": 29,
+        "tag": "h3",
+        "sourceHash": "0cd5360f5cd8098def6709c7120243088e1a58568eafb9c54d669145468cf0d7",
+        "beforeHash": "eac8f655490f2ab1c4bbdb5618252457ef0b9be4a8e1b9f98112f6a1a26d8e38",
+        "value": "Let’s build Giunchan’s next chapter together."
+      }
+    ],
+    "/business/brands/": [
+      {
+        "id": 61,
+        "index": 1,
+        "tag": "h1",
+        "sourceHash": "2592ecabfdb7c2a053be5cd4412ec288847d2e13bdda46498c3f04deb5a90e8a",
+        "beforeHash": "aa8f7fd04377ac129e0a635ce0bb602c20c62d3d352d37d3520723edb84d5eff",
+        "value": "dodoon. Inspired by life beneath the surface."
+      },
+      {
+        "id": 62,
+        "index": 5,
+        "tag": "h2",
+        "sourceHash": "26c37ac127d25062c0f9b537163722dbdb5f44df36bf779236d18fb5a42d88ac",
+        "beforeHash": "ca331de304e84bfc82bbd1c741d420d35403a46384bf50542fe533c9603aafc6",
+        "value": "It starts with a single thread."
+      },
+      {
+        "id": 63,
+        "index": 8,
+        "tag": "h2",
+        "sourceHash": "489db93bf9f8fc378528c4fe70f4b15b922adc20ccd9413bbbeb75f5fec50177",
+        "beforeHash": "0823d260bb5e87207b50340032300642a1b9262cba82e0eaf7f9f3d076e24805",
+        "value": "Threads connect. A hidden world takes shape."
+      },
+      {
+        "id": 64,
+        "index": 15,
+        "tag": "h2",
+        "sourceHash": "1ce8bf94ba7ab9a6fc17d760050d54aa6546c818f97afc66e0dba26f1f9c84e0",
+        "beforeHash": "87e0351d981adc584b2e16c9e5d34973c4ec85db93100e0c251d5d452e440893",
+        "value": "We look deeper to see what’s possible."
+      },
+      {
+        "id": 65,
+        "index": 19,
+        "tag": "h2",
+        "sourceHash": "c4522ce255a8e971adf049d41fbd624f8cdbd83d31e0af6e177f73b3e22201d6",
+        "beforeHash": "66aaea1dde5eb77c74761f4a1e94fadfa747b000effb383ea89f565cd5d9b4ae",
+        "value": "GMK®. Where different mycelia grow together."
+      },
+      {
+        "id": 66,
+        "index": 24,
+        "tag": "h2",
+        "sourceHash": "e44d9d9f28a7fe53e0555ad211602477a23f493bb4ea63ac4a1bcdba66f29000",
+        "beforeHash": "68d262d96486745a63589b779d6b12084680a9af63781fe2c84c4591486f7518",
+        "value": "The meaning behind dodoon."
+      },
+      {
+        "id": 67,
+        "index": 31,
+        "tag": "h2",
+        "sourceHash": "7e8fe076d747c8147def598ac97e2957ba5cccf644f30462914a83b80a71bf62",
+        "beforeHash": "feddf1f08bda4a51d09d0018b6c0a0cd7feb97a5445391f07b9b85c49a38acc1",
+        "value": "A little warmth. A little lift. Every day."
+      }
+    ],
+    "/products/": [
+      {
+        "id": 68,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "6ee16001207b6518f49cf555c49180916dd275c654e3ee3ac33c907ad2be2b1d",
+        "beforeHash": "5e3270d9998f3f6845748de0113bb18ca6292a28afd7969019885f6a39d1ad5b",
+        "value": "Discover GMK® in the dodoon range."
+      }
+    ],
+    "/products/masimyeon-giuncha/": [
+      {
+        "id": 69,
+        "index": 1,
+        "tag": "h2",
+        "sourceHash": "6ee60797eb9b1a8e674a85b2f578e0e1f895886c41ac097b6f18ab6f463c7e74",
+        "beforeHash": "258573cbbc5671c35694a47204a1b701510c21fbb2c02483f73f289fa8bbce5e",
+        "value": "A moment to pause. A cup to enjoy."
+      }
+    ],
+    "/products/mushroom-giuncha/": [
+      {
+        "id": 70,
+        "index": 1,
+        "tag": "h2",
+        "sourceHash": "a630443b5adc6858fa76aa4885dd2cb43f5b1dac3864216f484f9893e001dfac",
+        "beforeHash": "da65ce6d5ff7e59ced49434246186939fdb810978f8264b651df215ee31ce5bd",
+        "value": "Take a moment. Let it steep."
+      }
+    ],
+    "/products/giuncha-concentrate/": [
+      {
+        "id": 71,
+        "index": 1,
+        "tag": "h2",
+        "sourceHash": "320cd19fa4778246f9386583e3ce33ba001f85de6c1aff0771cf4d70ddd2d310",
+        "beforeHash": "df956c73b1d4d8b78cbdb196493cba75d931730c666d94a842d6e1a97da9fd38",
+        "value": "Make it your cup. Mix it your way."
+      }
+    ],
+    "/products/ttokttok-jelly/": [
+      {
+        "id": 72,
+        "index": 1,
+        "tag": "h2",
+        "sourceHash": "7dcf35ece9148c32153ac3f130e2cd6b09305a7a99256f019e8c49b68b251dc2",
+        "beforeHash": "4a7ee775863da91f5517fd026847838d5dd108c03021455205571f9b24708b63",
+        "value": "A burst of Shine Muscat flavor in every bite."
+      }
+    ],
+    "/products/mushroom-spoon/": [
+      {
+        "id": 73,
+        "index": 1,
+        "tag": "h2",
+        "sourceHash": "610116b108e81b403e8cafa0bb7a3b99ed89695df2833f4dcee1bedad2121b31",
+        "beforeHash": "2661391228a9e4979cb9f4462c5817304a2d1772023b2ba4c910c033e14dad0f",
+        "value": "Mycelium powder. Made for your daily routine."
+      }
+    ],
+    "/products/immun-mk/": [
+      {
+        "id": 74,
+        "index": 1,
+        "tag": "h2",
+        "sourceHash": "dc322ae07412cf9646e296ff9075c7e7015fb1076bcb12ad9bcddfbb273c6608",
+        "beforeHash": "65d3a71d584a458d6967b62f86c86b15fbc5e0c72b86205fe44a11da112904fb",
+        "value": "Make daily nutrition part of your routine."
+      }
+    ],
+    "/products/giunchan-bon/": [
+      {
+        "id": 75,
+        "index": 1,
+        "tag": "h2",
+        "sourceHash": "6800321a87c44f7751ff7e51be57e91d10b3833f99b84958d9803c538915c0cc",
+        "beforeHash": "7ee77ed589b0a14edcad7fc24c0e02fa67bda139bc48eee4ced3047287ab2739",
+        "value": "Giunchan’s ingredient expertise, brought to you."
+      }
+    ],
+    "/insights/": [
+      {
+        "id": 76,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "002387aab09a4b4524ddd3dbb6df4d1391d82468abdf0802dffc1dd72c81cf8c",
+        "beforeHash": "5d419a48320d48c861862dc69dcdd820efc7e753d864b1279e0e60bf837443f8",
+        "value": "Fresh perspectives on mycelia, ingredients and product development."
+      }
+    ],
+    "/gmk-note/": [
+      {
+        "id": 77,
+        "index": 2,
+        "tag": "h2",
+        "sourceHash": "ff8c84421dd045bb452329a278dedfc260566a7c1e55ffa459d96c1716224799",
+        "beforeHash": "a69134169a6db6043c79effe08b364594627b5b92600af0a3678d1b169ed8a4a",
+        "value": "A closer look at mushrooms and mycelia."
+      }
+    ],
+    "/contact/": [
+      {
+        "id": 78,
+        "index": 0,
+        "tag": "h1",
+        "sourceHash": "4fdd25ae9b224100d153c29fd70b0cc1d84c110b6a5f9febba72c0a9e84343b2",
+        "beforeHash": "8cd127a52638bb8e78eb9fc72d969802455efd003b87ec36a190a3546e84ebba",
+        "value": "Your next idea starts with a conversation."
+      },
+      {
+        "id": 79,
+        "index": 2,
+        "tag": "h2",
+        "sourceHash": "69ab71e5da2f3e37c507b2ebfacda3e9665bedc1eb48d9785713f26dd201cfba",
+        "beforeHash": "37036e56f6f684163c23a6fcde61b5c36c1310de3f39fd3679e679cec9650960",
+        "value": "Let’s talk about what you have in mind."
+      }
+    ]
+  }
+}
